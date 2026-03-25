@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>preti littol babee ..</title>
+</head>
+<body>
+    <h1>APPOINTMENT BOOKING FORM</h1><hr>
+
+    <br><form onsubmit="return printSummary()">  <!-- google forms ... type of thing .. -->
+        <label for="fname"><strong>Full name:</strong></label>
+        <input type="text" id="fname" name="fname"><br><br>
+        <!-- basically we re getting input from a user with this!!!!  -->
+        <label for="IDnum"><strong>ID #:</strong></label>
+        <input type="text" id="IDnum" name="IDnum"><br><br>
+
+        <label for="checkup"><strong>Service:</strong></label>
+        <select name="drop1" id="checkup">
+            <option value="Dental Check-up (PHP 850)">Dental Check-up (PHP 850)</option>
+            <option value="Eye Check-up (PHP900)">Eye Check-up (PHP900)</option>
+            <option value="Physical Exam (PHP 800)">Physical Exam (PHP 800)</option>
+        </select><br><br>
+
+        <label for="session"><strong>Sessions (Max. 3):</strong></label>
+        <input type="number" id="session" name="session" min="1" max="3"><br><br>
+
+        <label for="cusType"><strong>Customer Type:</strong></label>
+        <select name="drop2" id="cusType">
+            <option value="reg">Regular</option>
+            <option value="PWD/Senior">PWD/Senior</option>
+        </select><br><br>
+
+        <input type="submit"><hr>
+
+        <p id="demo1"></p>
+
+        <script src="script.js"></script>
+    </form>
+</body>
+</html>
